@@ -7,6 +7,10 @@ I create my own dataset based on the fruit image, the Image Categories are: appl
 ![](https://github.com/liuyunl777/CS-5542-LAB/blob/master/Lab%2005/documentation/banana.png)
 ![](https://github.com/liuyunl777/CS-5542-LAB/blob/master/Lab%2005/documentation/grape.png)
 ![](https://github.com/liuyunl777/CS-5542-LAB/blob/master/Lab%2005/documentation/orange.png)
+### 2.Client Application using Spark API 
+Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial. 
+I simply use the word count application and connect to the spark api, following is the screenshot of the code:
+![](https://github.com/liuyunl777/CS-5542-LAB/blob/master/Lab%2005/documentation/Screen%20Shot%202017-02-22%20at%2011.56.10%20PM.png)
 ## 3.Google Conversion API 
 Build a simple application to have a conversion about the summary you had generated about your video in Lab Assignment 3 Video Annotation.  
 ### input:
